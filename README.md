@@ -68,7 +68,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/zyvorai/velora"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/cards/apple.svg?v=color3" width="100%" alt="Apple Silicon: Velora, Gryvia for Apple, Macora, Nivora"/></a></td>
-<td width="50%" valign="top"><a href="https://github.com/zyvorai/zyvorai-argus"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/cards/assurance.svg?v=color3" width="100%" alt="Assurance: Argus, Kairo, KubeFlight, Kavira"/></a></td>
+<td width="50%" valign="top"><a href="https://github.com/zyvorai/zyvor-argus-site"><img src="https://raw.githubusercontent.com/zyvorai/.github/main/profile/assets/cards/assurance.svg?v=color3" width="100%" alt="Assurance: Argus, Kairo, KubeFlight, Kavira"/></a></td>
 </tr>
 </table>
 
@@ -95,9 +95,9 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 | 08 | **[Kairon](https://zyvor.dev/kairon)** | Kubernetes-native VM orchestration without KubeVirt or libvirt | [GitHub](https://github.com/zyvorai/zyvor-kairon) |
 | 09 | **[Kryton](https://zyvor.dev/kryton)** | Windows virtualization — one machine API across demo / lab / KubeVirt | [GitHub](https://github.com/zyvorai/zyvor-kryton) |
 | 10 | **[Iris](https://zyvor.dev/iris)** | Application operating layer for Kubernetes | [GitHub](https://github.com/zyvorai/iris) |
-| 11 | **[Haven](https://zyvor.dev/haven)** | Identity plane — Keycloak + Postgres as one product | [GitHub](https://github.com/zyvorai/zyvor-haven) |
+| 11 | **[Haven](https://zyvor.dev/haven)** | Your own OpenID Connect identity server, with HA PostgreSQL, on Kubernetes | [GitHub](https://github.com/zyvorai/zyvor-haven) |
 | 12 | **[Machina](https://zyvor.dev/machina)** | Private cloud on KVM — an OpenStack alternative in one command | [GitHub](https://github.com/zyvorai/zyvor-machina) |
-| 13 | **[Zyvor Fabric](https://zyvor.dev/zyvor-fabric)** | Private cloud control plane for Linux — VMs, networking, storage, security | [GitHub](https://github.com/zyvorai/zyvorai-fabric) |
+| 13 | **[Sentra](https://github.com/zyvorai/sentra)** (formerly Zyvor Fabric) | AI agents in sealed sandboxes on your own servers; a person approves changes | [GitHub](https://github.com/zyvorai/sentra) |
 | 14 | **[FluxVM](https://zyvor.dev/fluxvm)** | One API over Firecracker / Cloud Hypervisor / QEMU-KVM / Apple Virtualization.framework | [GitHub](https://github.com/zyvorai/zyvor-fluxvm) |
 | 15 | **[Aether](https://zyvor.dev/aether)** | One YAML, three runtimes — Podman, Kubernetes, KubeVirt, with scored placement and migration | [GitHub](https://github.com/zyvorai/Aether) |
 
@@ -110,7 +110,7 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 | 18 | **[Macora](https://zyvor.dev/macora)** | Your Mac's network, made clear — SwiftUI app, CLI and TUI | [GitHub](https://github.com/zyvorai/zyvor-macora) |
 | 19 | **[Nivora](https://zyvor.dev/nivora)** | See every connection on your Mac, per app | [GitHub](https://github.com/zyvorai/nivora) |
 | 20 | **[Vytrix](https://zyvor.dev/vytrix)** | Read-only activity monitor for macOS and Linux | [GitHub](https://github.com/zyvorai/vytrix) |
-| 21 | **Solvor · Teryon** | Private file Q&A for Merion · persistent SSH shells in Rust | [Solvor](https://github.com/zyvorai/solvor) · [Teryon](https://github.com/zyvorai/teryon) |
+| 21 | **Solvor · Teryon** | Drop a file, read it in a sealed cell on your Merion host · persistent SSH shells in Rust | [Solvor](https://github.com/zyvorai/solvor) · [Teryon](https://github.com/zyvorai/teryon) |
 
 ### 4 · Operate
 
@@ -222,7 +222,7 @@ Marketing & product narrative for GitHub — not the website build.
 | [CONTACT.md](CONTACT.md) | Intent-based routing |
 | [ORG.md](ORG.md) | `zyvorai/*` GitHub map |
 
-Website source (private): [`zyvorai/zyvor-web`](https://github.com/zyvorai/zyvor-web) → deploys **[zyvor.dev](https://zyvor.dev)**
+The website is **[zyvor.dev](https://zyvor.dev)**; its source is private.
 
 ---
 
