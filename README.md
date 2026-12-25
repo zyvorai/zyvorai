@@ -137,9 +137,11 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 
 ### 6 · Source-available
 
-[guestkit](https://github.com/zyvorai/zyvor-guestkit) · [FluxVM](https://github.com/zyvorai/zyvor-fluxvm) · [Aether](https://github.com/zyvorai/Aether) · [Kairon](https://github.com/zyvorai/zyvor-kairon) · [Kryton](https://github.com/zyvorai/zyvor-kryton) · [Haven](https://github.com/zyvorai/zyvor-haven) · [Scout](https://github.com/zyvorai/scout) · [Nodra](https://github.com/zyvorai/nodra) · [Macora](https://github.com/zyvorai/zyvor-macora) · [Rivora](https://github.com/zyvorai/zyvor-rivora) · [Shukra](https://github.com/zyvorai/zyvor-shukra) · [Paqtra](https://github.com/zyvorai/zyvor-paqtra) · [netevd](https://github.com/zyvorai/zyvor-netevd) · [Fleet](https://github.com/zyvorai/zyvorai-fleet) · [Kavira](https://github.com/zyvorai/kavira) · [Velora](https://github.com/zyvorai/velora) · [Gryvia Apple](https://github.com/zyvorai/gryvia-apple) · [Nivora](https://github.com/zyvorai/nivora) · [Chimera](https://github.com/zyvorai/chimera) · [Janus](https://github.com/zyvorai/janus) · [Kairo](https://github.com/zyvorai/kairo) · [KubeFlight](https://github.com/zyvorai/zyvor-kubeflight)
+[guestkit](https://github.com/zyvorai/zyvor-guestkit) · [FluxVM](https://github.com/zyvorai/zyvor-fluxvm) · [Aether](https://github.com/zyvorai/Aether) · [Kairon](https://github.com/zyvorai/zyvor-kairon) · [Kryton](https://github.com/zyvorai/zyvor-kryton) · [Haven](https://github.com/zyvorai/zyvor-haven) · [Scout](https://github.com/zyvorai/scout) · [Nodra](https://github.com/zyvorai/nodra) · [Rivora](https://github.com/zyvorai/zyvor-rivora) · [Shukra](https://github.com/zyvorai/zyvor-shukra) · [Paqtra](https://github.com/zyvorai/zyvor-paqtra) · [netevd](https://github.com/zyvorai/zyvor-netevd) · [Fleet](https://github.com/zyvorai/zyvorai-fleet) · [Kavira](https://github.com/zyvorai/kavira) · [Chimera](https://github.com/zyvorai/chimera) · [Janus](https://github.com/zyvorai/janus) · [Kairo](https://github.com/zyvorai/kairo) · [KubeFlight](https://github.com/zyvorai/zyvor-kubeflight)
 
 Each repository's `LICENSE` file states its terms. They are source-available, not OSI open source.
+
+Closed source (website, documentation and downloads only): [Macora](https://github.com/zyvorai/zyvor-macora) · [Velora](https://github.com/zyvorai/velora) · [Gryvia Apple](https://github.com/zyvorai/gryvia-apple) · [Nivora](https://github.com/zyvorai/nivora)
 
 Also public: [`h2kvm`](https://github.com/zyvorai/zyvor-h2kvm) · [`iris`](https://github.com/zyvorai/iris) · [`zyrion`](https://github.com/zyvorai/zyvor-zyrion-site) · [`veyron`](https://github.com/zyvorai/veyron) · [`solvor`](https://github.com/zyvorai/solvor) · [`teryon`](https://github.com/zyvorai/teryon) · [`ota`](https://github.com/zyvorai/ota) · [`yard`](https://github.com/zyvorai/yard) · [`zoreon`](https://github.com/zyvorai/zoreon) · [`relay-pubsub`](https://github.com/zyvorai/relay-pubsub) · [`relay-edge`](https://github.com/zyvorai/relay-edge) · [`netctl`](https://github.com/zyvorai/netctl) · [`cloud-netconfig`](https://github.com/zyvorai/zyvor-cloud-netconfig)
 
@@ -211,6 +213,6 @@ The website is **[zyvor.dev](https://zyvor.dev)**; its source is private.
 **Free to evaluate** for 60 days on any number of nodes (not for production).\
 **Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+Covered by the [Zyvor Production Licence v2.0](LICENSE) with the
 [Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
 Earlier releases keep the licence they shipped with.
