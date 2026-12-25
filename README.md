@@ -135,37 +135,11 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 | 33 | **[ZySign](https://zyvor.dev/zysign)** | macOS DSC for MCA21 V3 eFiling | [GitHub](https://github.com/zyvorai/zysign) |
 | 34 | **[Fleet](https://github.com/zyvorai/zyvorai-fleet) · [device-agent](https://github.com/zyvorai/zyvor-device-agent) · [ota](https://github.com/zyvorai/ota)** | Offline-first edge site control plane · hardware agent · signed A/B device updates | [GitHub](https://github.com/zyvorai/zyvorai-fleet) |
 
-### 6 · Open and source-available
+### 6 · Source-available
 
-<p align="center">
-  <a href="https://github.com/zyvorai/zyvor-guestkit"><img src="https://img.shields.io/badge/guestkit-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="guestkit"/></a>
-  <a href="https://github.com/zyvorai/zyvor-fluxvm"><img src="https://img.shields.io/badge/FluxVM-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="FluxVM"/></a>
-  <a href="https://github.com/zyvorai/Aether"><img src="https://img.shields.io/badge/Aether-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Aether"/></a>
-  <a href="https://github.com/zyvorai/zyvor-kairon"><img src="https://img.shields.io/badge/Kairon-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Kairon"/></a>
-  <a href="https://github.com/zyvorai/zyvorai-fabric"><img src="https://img.shields.io/badge/Fabric-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Fabric"/></a>
-  <a href="https://github.com/zyvorai/zyvor-kryton"><img src="https://img.shields.io/badge/Kryton-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Kryton"/></a>
-  <a href="https://github.com/zyvorai/zyvor-haven"><img src="https://img.shields.io/badge/Haven-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Haven"/></a>
-  <a href="https://github.com/zyvorai/scout"><img src="https://img.shields.io/badge/Scout-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Scout"/></a>
-  <a href="https://github.com/zyvorai/nodra"><img src="https://img.shields.io/badge/Nodra-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Nodra"/></a>
-  <a href="https://github.com/zyvorai/zyvor-macora"><img src="https://img.shields.io/badge/Macora-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Macora"/></a>
-  <a href="https://github.com/zyvorai/zyvor-rivora"><img src="https://img.shields.io/badge/Rivora-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Rivora"/></a>
-  <a href="https://github.com/zyvorai/zyvor-shukra"><img src="https://img.shields.io/badge/Shukra-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Shukra"/></a>
-  <a href="https://github.com/zyvorai/zyvor-paqtra"><img src="https://img.shields.io/badge/Paqtra-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Paqtra"/></a>
-  <a href="https://github.com/zyvorai/zyvor-netevd"><img src="https://img.shields.io/badge/netevd-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="netevd"/></a>
-  <a href="https://github.com/zyvorai/zyvorai-fleet"><img src="https://img.shields.io/badge/Fleet-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Fleet"/></a>
-  <a href="https://github.com/zyvorai/verixa"><img src="https://img.shields.io/badge/Verixa-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Verixa"/></a>
-  <a href="https://github.com/zyvorai/kavira"><img src="https://img.shields.io/badge/Kavira-Apache--2.0-0c1222?style=flat-square&color=14b8a6" alt="Kavira"/></a>
-  <a href="https://github.com/zyvorai/velora"><img src="https://img.shields.io/badge/Velora-BSL_1.1-0c1222?style=flat-square&color=ff8f3f" alt="Velora"/></a>
-  <a href="https://github.com/zyvorai/gryvia-apple"><img src="https://img.shields.io/badge/Gryvia_Apple-BUSL--1.1-0c1222?style=flat-square&color=ff8f3f" alt="Gryvia_Apple"/></a>
-  <a href="https://github.com/zyvorai/nivora"><img src="https://img.shields.io/badge/Nivora-BUSL--1.1-0c1222?style=flat-square&color=ff8f3f" alt="Nivora"/></a>
-  <a href="https://github.com/zyvorai/chimera"><img src="https://img.shields.io/badge/Chimera-Apache--2.0-0c1222?style=flat-square&color=ff8f3f" alt="Chimera"/></a>
-  <a href="https://github.com/zyvorai/janus"><img src="https://img.shields.io/badge/Janus-GPU_sim-0c1222?style=flat-square&color=ff8f3f" alt="Janus"/></a>
-  <a href="https://github.com/zyvorai/kairo"><img src="https://img.shields.io/badge/Kairo-change_intel-0c1222?style=flat-square&color=f0583a" alt="Kairo"/></a>
-  <a href="https://github.com/zyvorai/zyvor-kubeflight"><img src="https://img.shields.io/badge/KubeFlight-preflight-0c1222?style=flat-square&color=f0583a" alt="KubeFlight"/></a>
-  <a href="https://github.com/zyvorai/zyvorai-argus"><img src="https://img.shields.io/badge/Argus-QA_assurance-0c1222?style=flat-square&color=f0583a" alt="Argus"/></a>
-</p>
+[guestkit](https://github.com/zyvorai/zyvor-guestkit) · [FluxVM](https://github.com/zyvorai/zyvor-fluxvm) · [Aether](https://github.com/zyvorai/Aether) · [Kairon](https://github.com/zyvorai/zyvor-kairon) · [Kryton](https://github.com/zyvorai/zyvor-kryton) · [Haven](https://github.com/zyvorai/zyvor-haven) · [Scout](https://github.com/zyvorai/scout) · [Nodra](https://github.com/zyvorai/nodra) · [Macora](https://github.com/zyvorai/zyvor-macora) · [Rivora](https://github.com/zyvorai/zyvor-rivora) · [Shukra](https://github.com/zyvorai/zyvor-shukra) · [Paqtra](https://github.com/zyvorai/zyvor-paqtra) · [netevd](https://github.com/zyvorai/zyvor-netevd) · [Fleet](https://github.com/zyvorai/zyvorai-fleet) · [Kavira](https://github.com/zyvorai/kavira) · [Velora](https://github.com/zyvorai/velora) · [Gryvia Apple](https://github.com/zyvorai/gryvia-apple) · [Nivora](https://github.com/zyvorai/nivora) · [Chimera](https://github.com/zyvorai/chimera) · [Janus](https://github.com/zyvorai/janus) · [Kairo](https://github.com/zyvorai/kairo) · [KubeFlight](https://github.com/zyvorai/zyvor-kubeflight)
 
-Open source = Apache-2.0 badges. Orange `BSL`/`BUSL` badges are source-available, not OSI open source.
+Each repository's `LICENSE` file states its terms. They are source-available, not OSI open source.
 
 Also public: [`h2kvm`](https://github.com/zyvorai/zyvor-h2kvm) · [`iris`](https://github.com/zyvorai/iris) · [`zyrion`](https://github.com/zyvorai/zyvor-zyrion-site) · [`veyron`](https://github.com/zyvorai/veyron) · [`solvor`](https://github.com/zyvorai/solvor) · [`teryon`](https://github.com/zyvorai/teryon) · [`ota`](https://github.com/zyvorai/ota) · [`yard`](https://github.com/zyvorai/yard) · [`zoreon`](https://github.com/zyvorai/zoreon) · [`relay-pubsub`](https://github.com/zyvorai/relay-pubsub) · [`relay-edge`](https://github.com/zyvorai/relay-edge) · [`netctl`](https://github.com/zyvorai/netctl) · [`cloud-netconfig`](https://github.com/zyvorai/zyvor-cloud-netconfig)
 
