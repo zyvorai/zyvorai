@@ -38,8 +38,7 @@
 
   <!-- brand lockup, right of terminal -->
   <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial">
-    <rect x="860" y="170" width="56" height="56" rx="14" fill="url(#accent)"/>
-    <text x="888" y="208" text-anchor="middle" font-size="28" font-weight="800" fill="#0c1222">Z</text>
+    <g transform="translate(860 170) scale(0.5000)"><rect width="112" height="112" rx="25" fill="#0b0f19"/><path d="M27 29h56v14L47 69h36v14H25V69l36-26H27z" fill="#fff"/><rect x="77" y="22" width="15" height="15" rx="3" fill="#ff6a1a"/></g>
     <text x="936" y="200" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-1">zyvor</text>
     <text x="936" y="226" font-size="14" font-weight="600" fill="#94a3b8" letter-spacing="2.5">INFRASTRUCTURE SOFTWARE</text>
     <text x="860" y="280" font-size="17" fill="#cbd5e1">Leave lock-in.</text>
