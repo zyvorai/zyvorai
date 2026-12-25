@@ -149,19 +149,30 @@ Also public: [`h2kvm`](https://github.com/zyvorai/zyvor-h2kvm) · [`iris`](https
 
 ## Flagship journeys
 
-```text
-  HYPERVISOR EXIT          PRIVATE CLOUD RUN           AI / GPU ESTATE
-  ───────────────          ─────────────────           ───────────────
-  Transiva + Scout    →    Axiom + Zyrion + Veyron →   Zynera + Gryvia
-  Chimera + h2kvm     →    Kairon + FluxVM        →    Zynera + Janus (sim)
-  GuestKit            →    PacketWolf + Netra     →    IronWolf (metal)
-                           Atlas + Iris + Haven
+```mermaid
+flowchart LR
+  subgraph hv["Hypervisor exit"]
+    a1["Transiva + Scout"] --> a2["Chimera + h2kvm"] --> a3["GuestKit"]
+  end
+  subgraph pc["Private cloud run"]
+    b1["Axiom + Zyrion + Veyron"] --> b2["Kairon + FluxVM"] --> b3["PacketWolf + Netra<br/>Atlas + Iris + Haven"]
+  end
+  subgraph ai["AI / GPU estate"]
+    c1["Zynera + Gryvia"] --> c2["Zynera + Janus (sim)"] --> c3["IronWolf (metal)"]
+  end
+```
 
-  APPLE FLEET              EDGE RELIABILITY         RELEASE ASSURANCE
-  ───────────              ────────────────         ─────────────────
-  Velora + FluxVM     →    Zyvor Relay + Nodra →    Argus · Kairo · KubeFlight
-  Gryvia for Apple    →    Fleet + device-agent     Verixa · Kavira
-  Nivora + Macora          + ota (Ack·Act·Verify)   (specs · blast · rehearsal)
+```mermaid
+flowchart LR
+  subgraph ap["Apple fleet"]
+    d1["Velora + FluxVM"] --> d2["Gryvia for Apple"] --> d3["Nivora + Macora"]
+  end
+  subgraph ed["Edge reliability"]
+    e1["Zyvor Relay + Nodra"] --> e2["Fleet + device-agent"] --> e3["ota (Ack, Act, Verify)"]
+  end
+  subgraph ra["Release assurance"]
+    f1["Argus, Kairo, KubeFlight"] --> f2["Verixa, Kavira<br/>(specs, blast, rehearsal)"]
+  end
 ```
 
 <p align="center">
