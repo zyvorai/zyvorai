@@ -36,7 +36,7 @@
 |---------------|--------------|
 | License shock / HCI lock-in | **Transiva + Scout + Chimera + h2kvm + GuestKit** — discover → simulate → convert → assure |
 | Cloud bill regret | **Repatriation** onto private Kubernetes you control |
-| Five consoles for day-2 | **Axiom · Aether · Zeus · Iris · Veyron · Kairon · Kryton · Haven · Machina · Atlas · PacketWolf · Netra · Forge · IronWolf** |
+| Five consoles for day-2 | **Axiom · Aether · Zyrion · Iris · Veyron · Kairon · Kryton · Haven · Machina · Atlas · PacketWolf · Netra · Zynera · IronWolf** |
 | Macs are the new dev and inference fleet | **Velora · Gryvia for Apple · Macora · Nivora** — VMs, local models and fleet scheduling on Apple Silicon |
 | Alerts that “probably ran” | **Zyvor Relay** (+ Nodra at the edge) — Accept → Notify → Ack → Act → Verify |
 | Releases outrunning QA | **Argus · Kairo · KubeFlight · Verixa · Kavira** — specs, blast radius, preflight, agent rehearsal, outage replay |
@@ -90,7 +90,7 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 
 | | Product | Sell | |
 |---:|---------|------|---|
-| 06 | **[Zeus OS](https://zyvor.dev/zeus-os)** | Visual infrastructure OS for KubeVirt fleets | [GitHub](https://github.com/zyvorai/zeus-os) |
+| 06 | **[Zyrion](https://zyvor.dev/zyrion)** | Visual infrastructure OS for KubeVirt fleets | [GitHub](https://github.com/zyvorai/zyvor-zyrion-site) |
 | 07 | **[Veyron](https://zyvor.dev/veyron)** | Real VMs on Kubernetes — one console, API and CLI, no pod per VM | [GitHub](https://github.com/zyvorai/veyron) |
 | 08 | **[Kairon](https://zyvor.dev/kairon)** | Kubernetes-native VM orchestration without KubeVirt or libvirt | [GitHub](https://github.com/zyvorai/zyvor-kairon) |
 | 09 | **[Kryton](https://zyvor.dev/kryton)** | Windows virtualization — one machine API across demo / lab / KubeVirt | [GitHub](https://github.com/zyvorai/zyvor-kryton) |
@@ -110,7 +110,7 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 | 18 | **[Macora](https://zyvor.dev/macora)** | Your Mac's network, made clear — SwiftUI app, CLI and TUI | [GitHub](https://github.com/zyvorai/zyvor-macora) |
 | 19 | **[Nivora](https://zyvor.dev/nivora)** | See every connection on your Mac, per app | [GitHub](https://github.com/zyvorai/nivora) |
 | 20 | **[Vytrix](https://zyvor.dev/vytrix)** | Read-only activity monitor for macOS and Linux | [GitHub](https://github.com/zyvorai/vytrix) |
-| 21 | **Solvor · Teryon** | Private file Q&A for Keep · persistent SSH shells in Rust | [Solvor](https://github.com/zyvorai/solvor) · [Teryon](https://github.com/zyvorai/teryon) |
+| 21 | **Solvor · Teryon** | Private file Q&A for Merion · persistent SSH shells in Rust | [Solvor](https://github.com/zyvorai/solvor) · [Teryon](https://github.com/zyvorai/teryon) |
 
 ### 4 · Operate
 
@@ -122,19 +122,18 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 | 25 | **[PacketWolf](https://zyvor.dev/packetwolf)** | Every connection → the process that made it | [Open →](https://zyvor.dev/packetwolf) |
 | 26 | **[Netra](https://zyvor.dev/netra)** | eBPF network observability and leased emergency deny rules, any CNI | [GitHub](https://github.com/zyvorai/zyvor-netra) |
 | 27 | **[Rivora](https://zyvor.dev/rivora) · [Shukra](https://zyvor.dev/shukra)** | eBPF load balancing · eBPF runtime security for KVM | [Rivora](https://github.com/zyvorai/zyvor-rivora) · [Shukra](https://github.com/zyvorai/zyvor-shukra) |
-| 28 | **[Forge](https://zyvor.dev/forge)** | GPU & AI infrastructure on Kubernetes | [Open →](https://zyvor.dev/forge) |
-| 29 | **[Gryvia](https://zyvor.dev/gryvia)** | GPU platform for large-model training — admission, RDMA/NVLink, metering | [GitHub](https://github.com/zyvorai/zyvor-gryvia) |
-| 30 | **[Zynera](https://zyvor.dev/zynera)** | AI infrastructure control plane — private OpenAI-compatible gateway, gated promotion | [Open →](https://zyvor.dev/zynera) |
-| 31 | **[IronWolf](https://zyvor.dev/ironwolf)** | Bare-metal lifecycle (Metal3 + policy) | [Open →](https://zyvor.dev/ironwolf) |
-| 32 | **[Zyvor Relay](https://zyvor.dev/zyvor-relay)** | Accept → Notify → Ack → Act → Verify | [Open →](https://zyvor.dev/zyvor-relay) |
+| 28 | **[Gryvia](https://zyvor.dev/gryvia)** | GPU platform for large-model training — admission, RDMA/NVLink, metering | [GitHub](https://github.com/zyvorai/zyvor-gryvia) |
+| 29 | **[Zynera](https://zyvor.dev/zynera)** | AI infrastructure control plane — private OpenAI-compatible gateway, gated promotion | [Open →](https://zyvor.dev/zynera) |
+| 30 | **[IronWolf](https://zyvor.dev/ironwolf)** | Bare-metal lifecycle (Metal3 + policy) | [Open →](https://zyvor.dev/ironwolf) |
+| 31 | **[Zyvor Relay](https://zyvor.dev/zyvor-relay)** | Accept → Notify → Ack → Act → Verify | [Open →](https://zyvor.dev/zyvor-relay) |
 
 ### 5 · Scale, edge & compliance
 
 | | Product | Sell | |
 |---:|---------|------|---|
-| 33 | **[HyperCluster](https://zyvor.dev/hypercluster)** | Kubernetes lifecycle for bare metal / private cloud | [GitHub](https://github.com/zyvorai/hypercluster) |
-| 34 | **[ZySign](https://zyvor.dev/zysign)** | macOS DSC for MCA21 V3 eFiling | [GitHub](https://github.com/zyvorai/zysign) |
-| 35 | **[Fleet](https://github.com/zyvorai/zyvorai-fleet) · [device-agent](https://github.com/zyvorai/zyvor-device-agent) · [ota](https://github.com/zyvorai/ota)** | Offline-first edge site control plane · hardware agent · signed A/B device updates | [GitHub](https://github.com/zyvorai/zyvorai-fleet) |
+| 32 | **[HyperCluster](https://zyvor.dev/hypercluster)** | Kubernetes lifecycle for bare metal / private cloud | [GitHub](https://github.com/zyvorai/hypercluster) |
+| 33 | **[ZySign](https://zyvor.dev/zysign)** | macOS DSC for MCA21 V3 eFiling | [GitHub](https://github.com/zyvorai/zysign) |
+| 34 | **[Fleet](https://github.com/zyvorai/zyvorai-fleet) · [device-agent](https://github.com/zyvorai/zyvor-device-agent) · [ota](https://github.com/zyvorai/ota)** | Offline-first edge site control plane · hardware agent · signed A/B device updates | [GitHub](https://github.com/zyvorai/zyvorai-fleet) |
 
 ### 6 · Open and source-available
 
@@ -168,7 +167,7 @@ New here? Start with **[START-HERE.md](START-HERE.md)**: pick your goal, get the
 
 Open source = Apache-2.0 badges. Orange `BSL`/`BUSL` badges are source-available, not OSI open source.
 
-Also public: [`h2kvm`](https://github.com/zyvorai/zyvor-h2kvm) · [`iris`](https://github.com/zyvorai/iris) · [`zeus-os`](https://github.com/zyvorai/zeus-os) · [`veyron`](https://github.com/zyvorai/veyron) · [`solvor`](https://github.com/zyvorai/solvor) · [`teryon`](https://github.com/zyvorai/teryon) · [`ota`](https://github.com/zyvorai/ota) · [`yard`](https://github.com/zyvorai/yard) · [`zoreon`](https://github.com/zyvorai/zoreon) · [`relay-pubsub`](https://github.com/zyvorai/relay-pubsub) · [`relay-edge`](https://github.com/zyvorai/relay-edge) · [`netctl`](https://github.com/zyvorai/netctl) · [`cloud-netconfig`](https://github.com/zyvorai/zyvor-cloud-netconfig)
+Also public: [`h2kvm`](https://github.com/zyvorai/zyvor-h2kvm) · [`iris`](https://github.com/zyvorai/iris) · [`zyrion`](https://github.com/zyvorai/zyvor-zyrion-site) · [`veyron`](https://github.com/zyvorai/veyron) · [`solvor`](https://github.com/zyvorai/solvor) · [`teryon`](https://github.com/zyvorai/teryon) · [`ota`](https://github.com/zyvorai/ota) · [`yard`](https://github.com/zyvorai/yard) · [`zoreon`](https://github.com/zyvorai/zoreon) · [`relay-pubsub`](https://github.com/zyvorai/relay-pubsub) · [`relay-edge`](https://github.com/zyvorai/relay-edge) · [`netctl`](https://github.com/zyvorai/netctl) · [`cloud-netconfig`](https://github.com/zyvorai/zyvor-cloud-netconfig)
 
 ---
 
@@ -177,7 +176,7 @@ Also public: [`h2kvm`](https://github.com/zyvorai/zyvor-h2kvm) · [`iris`](https
 ```text
   HYPERVISOR EXIT          PRIVATE CLOUD RUN           AI / GPU ESTATE
   ───────────────          ─────────────────           ───────────────
-  Transiva + Scout    →    Axiom + Zeus + Veyron  →    Forge + Gryvia
+  Transiva + Scout    →    Axiom + Zyrion + Veyron →   Zynera + Gryvia
   Chimera + h2kvm     →    Kairon + FluxVM        →    Zynera + Janus (sim)
   GuestKit            →    PacketWolf + Netra     →    IronWolf (metal)
                            Atlas + Iris + Haven
