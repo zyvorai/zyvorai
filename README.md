@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/banner.svg" alt="Zyvor — Leave lock-in. Run on KVM, KubeVirt, Kubernetes." width="100%"/>
+  <img src="docs/assets/hero.svg" width="100%" alt="Zyvor — Leave lock-in. Run on KVM, KubeVirt, Kubernetes.">
 </p>
 
 <p align="center">
