@@ -215,7 +215,7 @@ The website is **[zyvor.dev](https://zyvor.dev)**; its source is private.
 
 <p align="center">
   <sub><b>Zyvor</b> · <a href="https://zyvor.dev">zyvor.dev</a> · <a href="https://github.com/zyvorai">github.com/zyvorai</a></sub><br/>
-  <sub>© 2026 ZyvorAI Labs Private Limited. All rights reserved.</sub>
+  <sub>© 2027 ZyvorAI Labs Private Limited. All rights reserved.</sub>
 </p>
 
 ## Licence
